@@ -12,7 +12,7 @@ from client import gemini_model  # ✅ Import model from client.py
 import google.generativeai as genai  # ✅ at the top of your file
 
 # ✅ Configure Gemini once at the start of your program (NOT inside loop)
-genai.configure(api_key="AIzaSyCOw7u0xmlCCYEZ9z32Hsxm9os93elj-Vc")
+genai.configure(api_key="Generate and put your API KEY")
 gemini_model = genai.GenerativeModel("gemini-2.5-flash")
 
 # free AI api key :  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
@@ -156,5 +156,6 @@ if __name__ =="__main__":
         
         except Exception as e:
             print(" Error; {0}".format(e))
+
 
     
